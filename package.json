@@ -1,0 +1,48 @@
+{
+  "name": "moblie-app-g8",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@expo/vector-icons": "^15.0.2",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-native-community/datetimepicker": "8.4.4",
+
+    "@react-native-firebase/app": "^23.3.1",
+    "@react-native-firebase/auth": "^23.3.1",
+    "@react-native-firebase/firestore": "^23.3.1",
+
+    "@react-native-picker/picker": "2.11.1",
+
+    "@react-navigation/bottom-tabs": "^7.4.7",
+    "@react-navigation/native": "^7.1.17",
+    "@react-navigation/native-stack": "^7.3.26",
+    "@supabase/supabase-js": "^2.58.0",
+    "base64-arraybuffer": "^1.0.2",
+    "expo": "~54.0.7",
+    "expo-file-system": "~19.0.15",
+    "expo-image-picker": "^17.0.8",
+    "expo-status-bar": "~3.0.8",
+    "firebase": "^12.2.1",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-native": "0.81.4",
+    "react-native-calendars": "^1.1313.0",
+    "react-native-chart-kit": "^6.12.0",
+    "react-native-gifted-charts": "^1.4.64",
+    "react-native-linear-gradient": "^2.8.3",
+    "react-native-safe-area-context": "~5.6.0",
+    "react-native-screens": "~4.16.0",
+    "react-native-svg": "^15.13.0",
+
+    "react-native-web": "^0.21.0",
+    "victory-native": "^41.20.1"
+
+  },
+  "private": true
+}
